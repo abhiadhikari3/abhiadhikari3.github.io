@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - Abhi Adhikari</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class'
+    }
+  </script>
+  <script>
+    if (localStorage.getItem('theme') === 'dark') {
+      document.documentElement.classList.add('dark');
+    }
+  </script>
+</head>
+<body class="bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100 font-sans">
+  <div class="max-w-2xl mx-auto p-6">
+    <a href="index.html" class="text-blue-600 hover:underline">← Home</a>
+    <h1 class="text-3xl font-bold mt-4 mb-4">About Me</h1>
+    <div class="flex flex-wrap items-start">
+      <img src="assets/abhi_profile_photo.JPG" alt="Abhi Adhikari Profile Photo" class="w-24 h-24 rounded-full mr-6 mb-4 float-left">
+    <div>
+      <p>
+        I’m Abhi Adhikari, a fifth-year PhD candidate in Electrical Engineering at Columbia University. My research focuses on millimeter-wave (mmWave) sensing and communication for beyond-5G wireless systems. I have collaborated with researchers at Nokia Bell Labs, IBM Research, NOAA, and Lockheed Martin on projects spanning software-defined radar, channel modeling, backscatter sensing and communication, and interference mitigation for weather instruments and satellite receivers.
+      </p>
+
+      <p class="mt-4">
+        My technical interests center on system design at the intersection of wireless technology, data science/AI, and scientific discovery, with the goal of advancing wireless research in new directions.
+      </p>
+
+      <p class="mt-4">
+        During my PhD, I explored the use of high-capacity mmWave communications as a potential fiber alternative in areas of New York City with limited broadband access. This work led to a large-scale measurement campaign studying 5G mmWave propagation through different types of urban building glass. We found that older buildings often lack UV coatings, resulting in up to 20 dB additional attenuation, and demonstrated that mmWave links can support data rates of up to 1 Gbps inside schools such as Hamilton Grange Middle School (published at ACM MobiHoc ’22, with the dataset available via NIST).
+      </p>
+
+      <p class="mt-4">
+        More recently, in collaboration with Nokia Bell Labs, we collected over 1,200 link measurements across Upper and Lower Manhattan and seven buildings around the Columbia campus. This work modeled around-corner propagation with approximately 5 dB lower RMSE than existing 3GPP models and demonstrated the ability to track signals from rooftop base stations for potential cellular V2X applications.
+      </p>
+
+      <p class="mt-4">
+        I received my B.S. in Computer Engineering (<em>magna cum laude</em>) from Drexel University in 2021 and plan to complete my PhD at Columbia University in May 2026. My technical expertise includes software-defined radio, mmWave systems, wireless system design, and data science/AI integration.
+      </p>
+    </div>
+    </div>
+    <div class="mt-6 flex space-x-4">
+      <a href="https://www.linkedin.com/in/abhi-adhikari/" target="_blank" class="text-blue-600 hover:underline flex items-center">
+        <svg class="w-6 h-6 mr-2" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-1.337-.026-3.063-1.867-3.063-1.872 0-2.159 1.459-2.159 2.967v5.7h-3v-11h2.879v1.5h.04c.401-.758 1.378-1.557 2.834-1.557 3.031 0 3.586 1.995 3.586 4.591v6.466z"/>
+        </svg>
+        LinkedIn
+      </a>
+      <a href="https://x.com/abhiadhikari3" target="_blank" class="text-blue-600 hover:underline flex items-center">
+        <svg class="w-6 h-6 mr-2" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+        </svg>
+        X
+      </a>
+    </div>
+  </div>
+</body>
+</html>
